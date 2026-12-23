@@ -1,0 +1,220 @@
+consloe.log("java is working");
+
+<html>
+
+<head>
+    <title>ATELIER Cafe | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+
+        <h1>ATELIER Cafe</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Contact Title -->
+    <section class="contact-title">
+
+        <h1>Contact Us</h1>
+
+        <p>We would love to hear from you</p>
+
+    </section>
+
+
+    <!-- Contact Information -->
+    <section class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <p>
+            Have a question or want to enjoy our delicious products?
+            Send us your order.
+        </p>
+
+        <div class="contact-details">
+
+            <div>
+                <h3>Our Location</h3>
+                <p>Visit ATELIER Cafe</p>
+            </div>
+
+            <div>
+                <h3>Opening Hours</h3>
+                <p>Monday - Sunday</p>
+                <p>8:00 AM - 10:00 PM</p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>We are happy to hear from you.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Order Form -->
+    <section class="order-section">
+
+        <h2>Place Your Order</h2>
+
+        <p>Fill out the form below to order your favorite items.</p>
+
+        <form id="orderForm">
+
+            <!-- Customer Name -->
+            <div class="form-group">
+
+                <label for="customerName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    name="customerName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Phone Number -->
+            <div class="form-group">
+
+                <label for="phone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter your phone number"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Product Selection -->
+            <div class="form-group">
+
+                <label for="product">Choose Your Product</label>
+
+                <select id="product" name="product" required>
+
+                    <option value="">Select a product</option>
+
+                    <optgroup label="Hot Coffee">
+                        <option value="Espresso">Espresso</option>
+                        <option value="Americano">Americano</option>
+                        <option value="Latte">Latte</option>
+                        <option value="Cappuccino">Cappuccino</option>
+                        <option value="Mocha">Mocha</option>
+                        <option value="Flat White">Flat White</option>
+                    </optgroup>
+
+                    <optgroup label="Cold Drinks">
+                        <option value="Iced Coffee">Iced Coffee</option>
+                        <option value="Iced Latte">Iced Latte</option>
+                        <option value="Cold Brew">Cold Brew</option>
+                    </optgroup>
+
+                    <optgroup label="Other Drinks">
+                        <option value="Hot Chocolate">Hot Chocolate</option>
+                        <option value="Matcha Latte">Matcha Latte</option>
+                        <option value="Milkshake">Milkshake</option>
+                        <option value="Fruit Smoothie">Fruit Smoothie</option>
+                        <option value="Tea">Tea</option>
+                    </optgroup>
+
+                    <optgroup label="Breakfast & Snacks">
+                        <option value="Croissant">Croissant</option>
+                        <option value="Club Sandwich">Club Sandwich</option>
+                        <option value="Pancakes">Pancakes</option>
+                        <option value="Toast">Toast</option>
+                    </optgroup>
+
+                    <optgroup label="Desserts">
+                        <option value="Chocolate Cake">Chocolate Cake</option>
+                        <option value="Cheesecake">Cheesecake</option>
+                        <option value="Brownie">Brownie</option>
+                        <option value="Tiramisu">Tiramisu</option>
+                    </optgroup>
+
+                </select>
+
+            </div>
+
+
+            <!-- Quantity -->
+            <div class="form-group">
+
+                <label for="quantity">Quantity</label>
+
+                <input
+                    type="number"
+                    id="quantity"
+                    name="quantity"
+                    min="1"
+                    max="20"
+                    value="1"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Additional Notes -->
+            <div class="form-group">
+
+                <label for="notes">Additional Notes</label>
+
+                <textarea
+                    id="notes"
+                    name="notes"
+                    rows="5"
+                    placeholder="Write your notes here..."
+                ></textarea>
+
+            </div>
+
+
+            <!-- Submit Button -->
+            <button type="submit">Place Order</button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <p>2026 ATELIER Cafe. All rights reserved.</p>
+
+    </footer>
+<script src="script.js" defer></script>
+</body>
+
+</html>
